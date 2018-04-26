@@ -19,4 +19,4 @@ The steps below depict how you can easily change the screen size of Acer Compute
 
 **Step 6:** Once done with adjusting the screen size, tap on the ‘Apply’ for the settings to be saved. 
 
-Even after following the above procedure, if you are not able to change the screen size of Acer computer, then contact Acer Customer Support [[icustomerservice](https://icustomerservice.net/acer-customer-service/)] to find immediate solutions. Our tech experts are available day and night, hence can be contacted at any point in time to get assistance on Acer computer-related technical issues.
+Even after following the above procedure, if you are not able to change the screen size of Acer computer, then contact Acer Customer Support [[**icustomerservice**](https://icustomerservice.net/acer-customer-service/)] to find immediate solutions. Our tech experts are available day and night, hence can be contacted at any point in time to get assistance on Acer computer-related technical issues.
