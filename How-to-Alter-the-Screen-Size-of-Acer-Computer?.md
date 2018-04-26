@@ -7,7 +7,7 @@ The steps below depict how you can easily change the screen size of Acer Compute
 **Read More:** [How to Access an Acer Aspire BIOS?](http://www.apsense.com/article/how-to-access-an-acer-aspire-bios.html)
 
 
-## Procedure to Change the Screen Size on Acer Computer:
+##Procedure to Change the Screen Size on Acer Computer:
 
 **Step 1:** On your computer, go to the ‘Desktop’.
 
